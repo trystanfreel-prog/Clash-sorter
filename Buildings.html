@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buildings - Clash Sorter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="troops.html">Troops</a>
+  <a href="buildings.html" class="active">Buildings</a>
+  <a href="spells.html">Spells</a>
+  <a href="champions.html">Champions</a>
+  <a href="towers.html">Towers</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2 onclick="toggle('buildingList')">Buildings List</h2>
+    <ul id="buildingList" class="buildings">
+      <li>Cannon</li>
+      <li>Inferno Tower</li>
+      <li>Goblin Hut</li>
+      <li>Tombstone</li>
+      <li>Tesla</li>
+      <li>Elixir Pump</li>
+      <li>Barbarian Hut</li>
+      <li>X-Bow</li>
+      <li>Goblin Cage</li>
+      <li>Mortar</li>
+      <li>Bomb Tower</li>
+      <li>Goblin Drill</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+function toggle(id) {
+  var list = document.getElementById(id);
+  list.style.display = (list.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+</body>
+</html>

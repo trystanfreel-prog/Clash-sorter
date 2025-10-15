@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Champions - Clash Sorter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="troops.html">Troops</a>
+  <a href="buildings.html">Buildings</a>
+  <a href="spells.html">Spells</a>
+  <a href="champions.html" class="active">Champions</a>
+  <a href="towers.html">Towers</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2 onclick="toggle('champList')">Champions List</h2>
+    <ul id="champList" class="champions">
+      <li>Boss Bandit</li>
+      <li>Golden Knight</li>
+      <li>Goblinstien</li>
+      <li>Skeleton King</li>
+      <li>Archer Queen</li>
+      <li>Monk</li>
+      <li>Little Prince</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+function toggle(id) {
+  var list = document.getElementById(id);
+  list.style.display = (list.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+</body>
+</html>

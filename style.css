@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e3c72;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+nav {
+  background: #162447;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: #ffcc00;
+}
+
+.container {
+  width: 80%;
+  margin: 20px auto;
+}
+
+.card {
+  background: #2a5298;
+  border: 2px solid #ffcc00;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.2em;
+}
+
+ul {
+  list-style: none;
+  padding-left: 20px;
+  display: none;
+}
+
+li {
+  padding: 5px;
+  margin: 4px 0;
+  border-radius: 5px;
+}
+
+/* Category colors */
+.troops li { background: #ff6b6b; }
+.buildings li { background: #4ecdc4; }
+.spells li { background: #ffd93d; color: #000; }
+.champions li { background: #6c5ce7; }
+.towers li { background: #00b894; }
+
+img{
+  height:2000px;
+  width: 2000px;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spells - Clash Sorter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="troops.html">Troops</a>
+  <a href="buildings.html">Buildings</a>
+  <a href="spells.html" class="active">Spells</a>
+  <a href="champions.html">Champions</a>
+  <a href="towers.html">Towers</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2 onclick="toggle('spellList')">Spells List</h2>
+    <ul id="spellList" class="spells">
+      <li>Fire Ball</li>
+      <li>Arrows</li>
+      <li>Goblin Barrel</li>
+      <li>Mirror</li>
+      <li>Lightning</li>
+      <li>Log</li>
+      <li>Freeze</li>
+      <li>Rage</li>
+      <li>Zap</li>
+      <li>Rocket</li>
+      <li>Void</li>
+      <li>Giant Snowball</li>
+      <li>Tornado</li>
+      <li>Goblin Curse</li>
+      <li>Poison</li>
+      <li>Clone</li>
+      <li>Vines</li>
+      <li>Royal Delivery</li>
+      <li>Graveyard</li>
+      <li>Earthquake</li>
+      <li>Barbarian Barrel</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+function toggle(id) {
+  var list = document.getElementById(id);
+  list.style.display = (list.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+</body>
+</html>

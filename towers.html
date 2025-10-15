@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Towers - Clash Sorter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="troops.html">Troops</a>
+  <a href="buildings.html">Buildings</a>
+  <a href="spells.html">Spells</a>
+  <a href="champions.html">Champions</a>
+  <a href="towers.html" class="active">Towers</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2 onclick="toggle('towerList')">Towers List</h2>
+    <ul id="towerList" class="towers">
+      <li>Princess Tower</li>
+      <li>Cannoneer</li>
+      <li>Dagger Duchess</li>
+      <li>Royal Chef</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+function toggle(id) {
+  var list = document.getElementById(id);
+  list.style.display = (list.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+</body>
+</html>
